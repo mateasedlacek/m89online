@@ -65,6 +65,33 @@
 .launch-sold progress::-moz-progress-bar{background:#e4572e;border-radius:20px}
 @media(max-width:850px){.launch-copy h1.launch-opening-title{font-size:clamp(34px,8vw,60px)}.launch-event-date{font-size:clamp(34px,7vw,50px)}}
 @media(max-width:600px){.launch-start strong{font-size:36px}}
+/* Otvoreni sat — tjedni kalendar */
+.open-hour{padding:clamp(38px,6vw,82px) 0;background:linear-gradient(130deg,#0c1724,#101f30 58%,#0b1420);border-bottom:1px solid #ffffff12;scroll-margin-top:100px}
+.open-hour-intro{display:grid;grid-template-columns:0.88fr 1.12fr;gap:clamp(20px,4vw,60px);align-items:center;margin-bottom:26px}
+.open-hour-intro .eyebrow{color:#ff8258;margin:0 0 10px}
+.open-hour h2{font-size:clamp(36px,5vw,68px);font-weight:900;letter-spacing:-.05em;line-height:1.04;margin:0}
+.open-hour h2 span{color:#3ca2ff}
+.open-hour-copy p{font-size:clamp(14px,1.3vw,16px);line-height:1.6;color:#c7d5e1;margin:0 0 9px}
+.open-hour-copy p:last-child{margin:0}.open-hour-copy strong{color:#f5f8fb}
+.open-calendar{border:1px solid #3ca2ff38;border-radius:18px;background:#0a1422;padding:clamp(12px,2vw,22px)}
+.open-calendar-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;margin:0 0 14px}
+.open-calendar-header h3{margin:0;font-size:17px;font-weight:800}.open-calendar-header>span{font-size:13px;font-weight:700;color:#b1c5d8}
+.open-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
+.open-day{min-width:0;background:#111e2c;border:1px solid #2b3c4e;border-radius:9px;min-height:145px;overflow:hidden}
+.open-day.has-session{border-color:#3ca2ff66;background:#13283d}
+.open-day-head{padding:11px 6px 8px;display:grid;gap:4px;text-align:center;border-bottom:1px solid #ffffff12}
+.open-day-head time{font-weight:900;font-size:20px;line-height:1.05;color:#a8bed2}
+.has-session .open-day-head time{color:#3ca2ff}
+.open-day-label{font-size:11px;font-weight:700;color:#b7c8d8}.open-day-short{display:none}
+.open-day-slots{display:grid;gap:5px;padding:6px}
+.open-slot{min-width:0;border-left:3px solid #e4572e;background:#28384b;padding:8px 5px 8px 6px;border-radius:4px;line-height:1.25}
+.open-slot span{display:block;color:#ff926e;font-size:9px;font-weight:900;letter-spacing:.02em;margin-bottom:4px}
+.open-slot strong{display:block;color:#fff;font-size:clamp(10px,1.04vw,14px);font-weight:800;white-space:nowrap;letter-spacing:-.035em}
+.open-no-slot{font-size:14px;color:#72869a;text-align:center;padding:8px}
+.open-calendar-empty{padding:16px;border:1px solid #31465b;border-radius:10px;color:#c7d5e1}
+.open-hour [hidden]{display:none!important}
+@media(max-width:850px){.open-hour-intro{grid-template-columns:1fr;gap:14px}.open-day-label{display:none}.open-day-short{display:block;font-size:11px;font-weight:800;letter-spacing:.03em;color:#b7c8d8}.open-week{gap:5px}.open-slot strong{font-size:11px}}
+@media(max-width:650px){.open-week{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.open-day{min-height:76px}.open-day.has-session{grid-column:span 2}.open-day-head time{font-size:18px}.open-day-slots{padding:5px}.open-slot strong{font-size:13px;letter-spacing:0}.open-slot span{font-size:9px}.open-calendar-header h3{font-size:15px}.open-calendar-header>span{font-size:12px}.open-no-slot{padding:3px}.open-hour-intro{margin-bottom:20px}}
 /* Newsletter — typography-only M89 artwork. */
 .newsletter-visual {
   position:relative; isolation:isolate; display:grid; place-items:center;
@@ -120,6 +147,48 @@
 <p class="launch-disclaimer">*Prikaz mercha je ilustrativan.</p>
 </aside></div></section>
 <div class="ticker" aria-label="Što pripremamo"><div class="ticker-track"><span>DOČEK NOVE TERETANE 31.12. · 13–18 h</span><i aria-hidden="true" class="ticker-divider"></i><span>POČETAK RADA 2.1.2027.</span><i aria-hidden="true" class="ticker-divider"></i><span>TERETANA</span><i aria-hidden="true" class="ticker-divider"></i><span>I VIŠE OD TERETANE</span><i aria-hidden="true" class="ticker-divider"></i><span>ZA SVE GENERACIJE</span><i aria-hidden="true" class="ticker-divider"></i><span>GRUPNI TRENINZI</span><i aria-hidden="true" class="ticker-divider"></i><span>INDIVIDUALNI TRENINZI</span><i aria-hidden="true" class="ticker-divider"></i><span>TRENINZI ZA DJECU</span><i aria-hidden="true" class="ticker-divider"></i><span>TRENINZI ZA UMIROVLJENIKE</span><i aria-hidden="true" class="ticker-divider"></i><span>DOČEK NOVE TERETANE 31.12. · 13–18 h</span><i aria-hidden="true" class="ticker-divider"></i><span>POČETAK RADA 2.1.2027.</span><i aria-hidden="true" class="ticker-divider"></i><span>TERETANA</span><i aria-hidden="true" class="ticker-divider"></i><span>I VIŠE OD TERETANE</span><i aria-hidden="true" class="ticker-divider"></i><span>ZA SVE GENERACIJE</span><i aria-hidden="true" class="ticker-divider"></i><span>GRUPNI TRENINZI</span><i aria-hidden="true" class="ticker-divider"></i><span>INDIVIDUALNI TRENINZI</span><i aria-hidden="true" class="ticker-divider"></i><span>TRENINZI ZA DJECU</span><i aria-hidden="true" class="ticker-divider"></i><span>TRENINZI ZA UMIROVLJENIKE</span><i aria-hidden="true" class="ticker-divider"></i></div></div>
+<section class="open-hour" id="otvoreni-sat" aria-labelledby="open-hour-title">
+<div class="shell">
+<div class="open-hour-intro">
+<div><p class="eyebrow">PRVI PUT U TERETANI?</p><h2 id="open-hour-title">OTVORENI <span>SAT.</span></h2></div>
+<div class="open-hour-copy"><p>Upoznaj našu teretanu, isprobaj sprave i odradi svoj prvi samostalni trening <strong>besplatno.</strong> Tijekom Otvorenog sata trener je dostupan za pomoć i objašnjavanje korištenja sprava.</p><p><strong>Rezervacija nije potrebna.</strong> Dođi nekoliko minuta ranije kako bi stigao/la ispuniti upisni list. Za maloljetnike list mora pregledati i potpisati roditelj/skrbnik.</p></div>
+</div>
+<div class="open-calendar" id="open-calendar">
+<div class="open-calendar-header"><h3>Planirani termini</h3><span>4. – 10. siječnja 2027.</span></div>
+<div class="open-week" aria-label="Tjedni raspored od 4. do 10. siječnja 2027.">
+<div class="open-day" role="group" aria-label="Ponedjeljak, 04.01."><div class="open-day-head"><span class="open-day-label">Ponedjeljak</span><span class="open-day-short" aria-hidden="true">PON</span><time datetime="2027-01-04">04.01.</time></div><div class="open-day-slots"><span class="open-no-slot">—</span></div></div>
+<div class="open-day has-session" role="group" aria-label="Utorak, 05.01."><div class="open-day-head"><span class="open-day-label">Utorak</span><span class="open-day-short" aria-hidden="true">UTO</span><time datetime="2027-01-05">05.01.</time></div><div class="open-day-slots"><div class="open-slot" data-end="2027-01-05T15:30:00+01:00"><span>OTVORENI SAT</span><strong><time datetime="2027-01-05T14:30:00+01:00">14.30</time>–<time datetime="2027-01-05T15:30:00+01:00">15.30</time> h</strong></div><span class="open-no-slot" hidden>—</span></div></div>
+<div class="open-day" role="group" aria-label="Srijeda, 06.01."><div class="open-day-head"><span class="open-day-label">Srijeda</span><span class="open-day-short" aria-hidden="true">SRI</span><time datetime="2027-01-06">06.01.</time></div><div class="open-day-slots"><span class="open-no-slot">—</span></div></div>
+<div class="open-day" role="group" aria-label="Četvrtak, 07.01."><div class="open-day-head"><span class="open-day-label">Četvrtak</span><span class="open-day-short" aria-hidden="true">ČET</span><time datetime="2027-01-07">07.01.</time></div><div class="open-day-slots"><span class="open-no-slot">—</span></div></div>
+<div class="open-day has-session" role="group" aria-label="Petak, 08.01."><div class="open-day-head"><span class="open-day-label">Petak</span><span class="open-day-short" aria-hidden="true">PET</span><time datetime="2027-01-08">08.01.</time></div><div class="open-day-slots"><div class="open-slot" data-end="2027-01-08T17:30:00+01:00"><span>OTVORENI SAT</span><strong><time datetime="2027-01-08T16:00:00+01:00">16.00</time>–<time datetime="2027-01-08T17:30:00+01:00">17.30</time> h</strong></div><div class="open-slot" data-end="2027-01-08T21:00:00+01:00"><span>OTVORENI SAT</span><strong><time datetime="2027-01-08T19:30:00+01:00">19.30</time>–<time datetime="2027-01-08T21:00:00+01:00">21.00</time> h</strong></div><span class="open-no-slot" hidden>—</span></div></div>
+<div class="open-day" role="group" aria-label="Subota, 09.01."><div class="open-day-head"><span class="open-day-label">Subota</span><span class="open-day-short" aria-hidden="true">SUB</span><time datetime="2027-01-09">09.01.</time></div><div class="open-day-slots"><span class="open-no-slot">—</span></div></div>
+<div class="open-day" role="group" aria-label="Nedjelja, 10.01."><div class="open-day-head"><span class="open-day-label">Nedjelja</span><span class="open-day-short" aria-hidden="true">NED</span><time datetime="2027-01-10">10.01.</time></div><div class="open-day-slots"><span class="open-no-slot">—</span></div></div>
+</div></div>
+<p class="open-calendar-empty" id="open-calendar-empty" hidden>Novi termini Otvorenog sata bit će objavljeni uskoro.</p>
+</div>
+</section>
+<script>
+(function(){
+  function refreshOpenHours(){
+    var cal=document.getElementById('open-calendar'), empty=document.getElementById('open-calendar-empty');
+    if(!cal||!empty)return;
+    var now=Date.now(), remaining=0;
+    cal.querySelectorAll('.open-day').forEach(function(day){
+      var count=0;
+      day.querySelectorAll('.open-slot').forEach(function(slot){
+        var end=Date.parse(slot.dataset.end);
+        slot.hidden=Number.isFinite(end)&&end<=now;
+        if(!slot.hidden){count++;remaining++;}
+      });
+      day.classList.toggle('has-session',count>0);
+      day.querySelector('.open-no-slot').hidden=count>0;
+    });
+    cal.hidden=remaining===0;empty.hidden=remaining!==0;
+  }
+  refreshOpenHours();
+  setInterval(refreshOpenHours,60000);
+})();
+</script>
 <section class="section shell" id="prostor"><div class="section-heading reveal"><p class="eyebrow">NOVO POGLAVLJE M89</p><h2>VIŠE PROSTORA.<br><span>VIŠE MOGUĆNOSTI.</span></h2><p>Pripremamo puno više od klasične teretane.</p></div><div class="tiles"><article class="tile tile-one reveal"><span class="tile-no">01 / PROSTOR</span><div class="tile-art circles"></div><div class="tile-content"><h3>NOVA<br>TERETANA.</h3><p>Za tvoj tempo. Za tvoj cilj.</p></div></article><article class="tile tile-two reveal"><span class="tile-no">02 / ZAJEDNICA</span><div class="tile-art stripes"></div><div class="tile-content"><h3>ZA SVE<br>GENERACIJE.</h3><p>Od najmlađih do najstarijih.</p></div></article><article class="tile tile-three reveal"><span class="tile-no">03 / PRISTUP</span><div class="tile-art glow"></div><div class="tile-content"><h3>STRUČNO.<br>OSOBNO.</h3><p>Trening s razlogom i planom.</p></div></article></div><p class="placeholder-note">Vidimo se na novoj adresi u Centru 2!</p></section>
 <section class="team-section" id="tim"><div class="shell team-layout"><div class="team-intro reveal"><p class="eyebrow">NAŠA PRIČA I LJUDI</p><h2>OD <span>2017.</span><br>GRADIMO<br>NEŠTO VIŠE.</h2><p>Znanje, iskustvo i individualan pristup. Upoznaj ljude iza M89.</p><div class="team-controls"><button type="button" id="prev" aria-label="Prethodni član tima">←</button><button type="button" id="next" aria-label="Sljedeći član tima">→</button><span id="team-count" aria-live="polite">01 / 03</span></div></div><div class="team-slider reveal" aria-label="Galerija tima"><div class="team-track" id="team-track"><article class="team-card"><div class="team-photo"><span>USKORO</span></div><div class="team-details"><span>01 / TIM M89</span><h3>dr. sc. Matea Sedlaček</h3><p>mag. cin.</p></div></article><article class="team-card"><div class="team-photo photo-two"><span>USKORO</span></div><div class="team-details"><span>02 / TIM M89</span><h3>Luka Vizner</h3><p>univ. bacc. cin.</p></div></article><article class="team-card"><div class="team-photo photo-three"><span>USKORO</span></div><div class="team-details"><span>03 / TIM M89</span><h3>Borna Čimbur</h3><p>mag. cin.</p></div></article></div><div class="team-dots" id="team-dots"><button aria-label="Matea" class="active" data-slide="0"></button><button aria-label="Luka" data-slide="1"></button><button aria-label="Borna" data-slide="2"></button></div></div></div></section>
 <section class="tease-section" id="prijava"><div class="shell tease-grid"><div class="tease-visual newsletter-visual reveal"><div class="newsletter-visual-text">PRIJAVI SE NA<br><strong>NEWSLETTER.</strong></div></div><div class="tease-copy reveal"><p class="eyebrow">OSTANI U TOKU S M89</p><h2>NOVOSTI IZ<br><span>M89.</span></h2><p>Prati novosti iz našeg novog prostora, programe i posebne ponude.</p><p>Prijavi se i saznaj sve što pripremamo.</p><div class="signup-box"><div class="signup-title">PRIJAVI SE NA NEWSLETTER</div><p>Upiši svoje podatke za M89 novosti i ponude.</p><form class="newsletter-form" action="https://members.m89.online/email_lists/916568/subscriptions" accept-charset="UTF-8" method="post"><label for="subscriber-name">Ime</label><input id="subscriber-name" type="text" name="name" autocomplete="given-name" placeholder="Tvoje ime"><label for="subscriber-email">E-mail adresa <span aria-hidden="true">*</span></label><input id="subscriber-email" type="email" name="email" autocomplete="email" required placeholder="ime@primjer.hr"><label class="consent"><input type="checkbox" required name="m89_consent_ui" value="yes"><span>Želim primati e-mail novosti i ponude CTA M89. Upoznat/a sam s <a href="politika-privatnosti.html" target="_blank" rel="noopener">politikom privatnosti</a>. Prijavu mogu povući u bilo kojem trenutku.</span></label><button class="button primary full" type="submit">PRIJAVI ME NA LISTU &#8599;&#65038;</button></form></div></div></div></section>
@@ -145,6 +214,7 @@
       <h3>INFORMACIJE</h3>
       <a href="/">Naslovnica</a>
       <a href="/cjenik.html">Cjenik</a>
+      <a href="/#otvoreni-sat">Otvoreni sat</a>
       <a href="/original-100/">ORIGINAL 100</a>
       <a href="/politika-privatnosti.html">Politika privatnosti</a>
     </div>
